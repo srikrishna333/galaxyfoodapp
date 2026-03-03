@@ -1,0 +1,5 @@
+{
+  "name": "Galaxy of Food",
+  "description": "A futuristic food delivery experience inspired by Swiggy and BigBasket, featuring a galaxy-themed UI, smart cart, and advanced order tracking.",
+  "requestFramePermissions": ["geolocation"]
+}
